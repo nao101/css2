@@ -1,0 +1,27 @@
+#extH {
+    background-color: #0d47a1;
+    color: white;
+    padding: 10px;
+    font-family: Georgia;
+    text-align: center;
+    width: 80%;
+    margin: 20px auto;
+}
+
+#extP {
+    background-color: #bbdefb;
+    color: #0d47a1;
+    padding: 10px;
+    font-size: 18px;
+    width: 80%;
+    margin: 0 auto 20px auto;
+}
+
+/* Image beside 3rd paragraph */
+#img3 {
+    float: right;
+    width: 180px;
+    margin-left: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}

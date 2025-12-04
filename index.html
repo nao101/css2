@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Types Example</title>
+
+    <!-- INTERNAL CSS (for 2nd heading + paragraph) -->
+    <style>
+        h2 {
+            background-color: #4a148c;
+            color: white;
+            padding: 10px;
+            text-align: center;
+            width: 80%;
+            margin: 20px auto;
+        }
+
+        p {
+            background-color: #e1bee7;
+            color: #4a148c;
+            padding: 10px;
+            font-size: 18px;
+            width: 80%;
+            margin: 0 auto 20px auto;
+        }
+
+        /* Image style for internal paragraph */
+        #img2 {
+            float: right;
+            width: 180px;
+            margin-left: 15px;
+            margin-bottom: 10px;
+            border-radius: 8px;
+        }
+    </style>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- INLINE CSS -->
+    <h1 style="
+        background-color: darkgreen;
+        color: white;
+        padding: 10px;
+        text-align: center;
+        width: 80%;
+        margin: 20px auto;
+    ">
+        The Global Climate Crisis: A Summary
+    </h1>
+
+    <p style="
+        background-color: lightgreen;
+        color: black;
+        padding: 10px;
+        font-size: 18px;
+        width: 80%;
+        margin: 0 auto 20px auto;
+    ">
+        <img src="img1.jpg" alt="Climate Image" style="float:right; width:180px; margin-left:15px; margin-bottom:10px; border-radius:8px;">
+        Climate change refers to long-term shifts in temperatures and weather patterns, primarily driven by human activities, particularly the burning of fossil fuels (coal, oil, and gas) since the Industrial Revolution. This activity releases vast amounts of greenhouse gases (like carbon dioxide and methane) into the atmosphere, which act like a blanket, trapping the sun's heat and causing the planet's average temperature to rise—a phenomenon known as global warming.
+    </p>
+
+    <!-- INTERNAL CSS -->
+    <h2>Major Impacts and Effects</h2>
+
+    <p>
+        <img src="img2.jpg" id="img2" alt="Climate Impact">
+        The consequences of this warming are already widespread and intensifying.
+
+        <br><br>
+        1. <b>Extreme Weather Events:</b> Increased frequency and intensity of heatwaves, droughts, wildfires, heavy rainfall, and catastrophic storms like hurricanes and cyclones.
+        <br><br>
+        2. <b>Rising Sea Levels:</b> Warming oceans cause water to expand, and melting glaciers add massive amounts of water, threatening coastal and island communities.
+        <br><br>
+        3. <b>Impacts on Humanity:</b> Threats to food and water security, increased health risks, and climate-related displacement and conflict.
+    </p>
+
+    <!-- EXTERNAL CSS -->
+    <h3 id="extH">The Call to Action</h3>
+
+    <p id="extP">
+        <img src="img3.jpg" id="img3" alt="Climate Action">
+        Solutions to climate change fall into two main categories: Mitigation and Adaptation. Mitigation addresses the causes by reducing greenhouse gases, while adaptation addresses the unavoidable impacts.
+    </p>
+
+</body>
+</html>
